@@ -1,0 +1,9 @@
+# perf output
+perf.data
+perf.data.old
+out.perf
+out.folded
+*.svg
+
+# cloned at run time per FLAMEGRAPH.md
+FlameGraph/
